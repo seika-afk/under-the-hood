@@ -54,11 +54,11 @@ An operation is idempotent if performing it many times has the _same effect on t
 
 
 
+
 ### Delete : IdemPotent
 
 ### POST : 
 non idempotent , but can make with idempotent keys
-
 
 ## List APIS
 
@@ -109,4 +109,3 @@ Pass resource fields as query params to narrow the list: `?status=active`, or co
 ### 6. Version your API
 ### 7. Handle collections gracefully
 ### 8. Design clear, structured errors
-### 9 . Complete

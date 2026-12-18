@@ -1,9 +1,10 @@
 Started : 06 November 2026
-Ended : 
+Ended : 18 December 2026
+By : Dave Thomas,Andy Hunt
 # Chapter 0
 
-Pragmatic philosophy is the idea that you should judge ideas, decisions, and actions by their practical consequences and whether they actually work in reality
 
+Pragmatic philosophy is the idea that you should judge ideas, decisions, and actions by their practical consequences and whether they actually work in reality
 One of the cornerstones of the pragmatic philosophy is the idea of taking responsibility for yourself and your actions in terms of your career advancement
 
 ```
@@ -318,7 +319,7 @@ readability
 formating
 ```
 
--- dont think of how feature can  be useful, but rather how it can go wrong
+-- **dont think of how feature can  be useful, but rather how it can go wrong**
 
 `you should not be thinking about the syntax but the problem you are trying to solve`
 
@@ -341,4 +342,300 @@ investigative technique
 - lanugage doesnt know your constraints
 - make code deterministic
 ```
+
+
+```
+We now use the phrase “select is broken’’ as a gentle reminder whenever one of us starts blaming the system for a fault that is likely to be our own.
+```
+
+
+Keep daybook / journal 
+
+---
+# Chapter 4 
+
+
+"you cant write perfect software"
+
+
+### Design by contract
+
+
+Document the rights and responsibilites of a software modules to ensure program correctness.
+One that does no more and no less than it claims to do. Documenting and verifying that claim is the heart of Design by Contract
+
+**DBC (Design by Contract)** is a software development approach where you define explicit rules that a piece of code must follow.
+
+These rules are called **contracts**, and they consist of:
+
+1. **Preconditions** – What must be true before a function executes.
+    
+2. **Postconditions** – What must be true after a function executes.
+    
+3. **Invariants** – What must always remain true about an object.
+
+```python
+class BankAccount:
+    def __init__(self, balance):
+        # Invariant: balance cannot be negative
+        assert balance >= 0
+        self.balance = balance
+
+    def withdraw(self, amount):
+        # PRECONDITION
+        assert amount > 0, "Amount must be positive"
+        assert amount <= self.balance, "Insufficient balance"
+
+        old_balance = self.balance
+
+        self.balance -= amount
+
+        # POSTCONDITION
+        assert self.balance == old_balance - amount
+
+        return self.balance
+
+
+account = BankAccount(1000)
+
+print(account.withdraw(300))  # 700
+print(account.withdraw(900))  # AssertionError
+```
+
+### Crash early
+
+crash is one of the best thing you can do
+
+defensive programming is a waste of time, let it crash
+
+A dead program normally does a lot less damage than a crippled one.
+
+Use assertions to  prevent the impossible
+
+
+
+# Chapter 5 : Bend or Break
+
+keep the code flexible 
+
+
+#### Decoupling
+
+
+When you are designing something you want to be rigid, a bridge or a tower perhaps, you couple the components together
+The links work (mostly only) together to make the structure rigid.
+
+keep your code decoupled , because that makes it easier to change
+
+"they should not be coupled such that we are not aware of what gets affected by a change"
+
+##### Dont chain method calls
+
+> Inheritence adds coupling
+
+Keeping your code shy: having it only deal with things it directly knows about, will help keep your applications decoupled
+
+"coupling affects ETC principle"
+
+
+### Juggling Real world
+
+> writing responsive code
+
+###### Events
+write applications that responds to events[An event represents the availability of information. It might come from the outside world: a user clicking a button, or a stock quote update. It might be internal: the result of a calculation is ready, a search finishes.]
+
+#### 4 methods to write 
+
+###### 1. Finite State machine
+
+![[Pasted image 20261213154604.png]]
+
+
+
+![[Pasted image 20261213154911.png]]
+
+
+##### Observer pattern
+
+In the observer pattern we have a source of events, called the observable and a list of clients, the observers, who are interested in those events
+
+
+
+"Programs are about data"
+
+
+### Inheritance Tax
+
+```
+You wanted a banana but what you got was a gorilla holding the banana and the entire jungle
+```
+
+
+> Prefer Interfaces t o Express Polymorphism
+```python
+interface Flyable {
+    void fly();
+}
+
+class Bird implements Flyable {
+    public void fly() {
+        System.out.println("Bird is flying");
+    }
+}
+
+class Airplane implements Flyable {
+    public void fly() {
+        System.out.println("Airplane is flying");
+    }
+}
+```
+
+
+for go 
+```go
+package main
+
+import "fmt"
+
+type Animal struct {
+    Name string
+}
+
+func (a Animal) Eat() {
+    fmt.Println(a.Name, "is eating")
+}
+
+type Dog struct {
+    Animal // Embedding
+}
+
+func main() {
+    d := Dog{
+        Animal: Animal{Name: "Tommy"},
+    }
+
+    d.Eat() // Inherited-like behaviour
+}
+```
+#### Configuration
+
+
+## Concurrency
+
+Concurrency is when the execution of two or more pieces of code act as if they run at the same time.Parallelism is when they do run at the same time
+
+- async
+- go routines
+
+
+```
+Temporal coupling happens when your code imposes a sequence on things that is not required to solve the problem at hand
+```
+
+
+> Analyze workflow to improve Concurrency
+
+
+
+### Activity Diagram on COncurrency
+
+![[Pasted image 20261216135250.png]]
+
+- the ---- is the synchronization line
+Remember the distinction: concurrency is a software mechanism, and parallelism is a hardware concern
+
+If we have multiple processors, either locally or remotely, then if we can split work out among them we can reduce the overall time things take.
+
+
+
+> Shared state is incorrect state
+![[Pasted image 20261216135950.png]]
+
+
+smtg like websocket but websocket is a communication protocol
+
+
+"programming by coincidence—the code might work, but there’s no particular reason why"
+
+
+"Your code is trying to tell you something. It’s saying that this is harder than it should be. Maybe the structure or design is wrong,"
+
+
+### Refacatoring
+
+disciplined technique for restructuring an existing body of code, altering its internal structure without changing its external behavior.
+
+- external behaviour does not changee
+
+### When Should You Refactor?
+
+You refactor when you’ve learned something; when you understand something better than you did last year, yesterday, or even just ten minutes ago.
+
+> for performance
+> or decoupling
+
+
+
+## Tests
+
+Tests are the first users of our codew
+
+> Learn from youtube, about how to write tests
+
+
+"Good fences make good neighbors."
+
+`Security through obscurity just doesn’t work.`
+
+Pragmatic Programmers have a healthy amount of paranoia.We know we have faults and limitations, and that external attackers will seize on any opening we leave to compromise our systems
+
+1. Minimize Attack Surface Area
+2. Principle of Least Privilege
+3. Secure Defaults
+4. Encrypt Sensitive Data
+5. Maintain Security Updates
+
+
+The secret to solving the puzzle is to identify the real (not imagined) constraints, and find a solution therein. Some constraints are absolute; others are merely preconceived notions. Absolute constraints must be honored, however distasteful or stupid they may appear to be.
+
+
+
+The popular buzz-phrase “thinking outside the box” encourages us to recognize constraints that might not be applicable and to ignore them
+
+![[Pasted image 20261218144422.png]]
+
+
+
+## Final Chapter 9 
+
+- Good software requires good teamwork.
+    
+- Automate repetitive work.
+    
+- Communicate clearly.
+    
+- Prioritize user value over technical vanity.
+    
+- Continuously improve your workflow.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
