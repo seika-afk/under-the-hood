@@ -8,38 +8,75 @@
         "type": "tabs",
         "children": [
           {
-            "id": "055a1338bc695e50",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Books.canvas",
-                "viewState": {
-                  "x": 185.23785852123578,
-                  "y": 94.698876534856,
-                  "zoom": -0.17847530480624096
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Books"
-            }
-          },
-          {
-            "id": "f475f4943032b7d9",
+            "id": "c31598c99a5bc159",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "backend/Chapters/Chapter 10.md",
+                "file": "Systems/Philosophy of software design.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Chapter 10"
+              "title": "Philosophy of software design"
+            }
+          },
+          {
+            "id": "98e8b6b9219885db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "backend/Chapter 12.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 12"
+            }
+          },
+          {
+            "id": "cdcc3a99e9b29fc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Security/Web Security/Chapter 3.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 3"
+            }
+          },
+          {
+            "id": "53c71391afd91ac7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Memory/Resource.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Resource"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -101,7 +138,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "right": {
@@ -207,32 +244,43 @@
       "canvas:Create new canvas": false
     }
   },
-  "active": "f475f4943032b7d9",
+  "active": "53c71391afd91ac7",
   "lastOpenFiles": [
-    "Books.canvas",
-    "backend/Chapters/Chapter 10.md",
-    "Pasted image 20261218151620.png",
-    "Pasted image 20261218151346.png",
-    "backend/Chapters/Chapter 9.md",
-    "backend/Images/Pasted image 20261218150627.png",
-    "backend/Images/Pasted image 20261217124909.png",
+    "Security/Web Security/Chapter 3.md",
+    "Security/Web Security/Chapter 1.md",
+    "backend/Chapter 12.md",
+    "Systems/Philosophy of software design.md",
+    "Memory/Resource.md",
+    "backend/Chapters/Chapter 4.md",
+    "backend/Chapters/Chapter 3.md",
+    "backend/Chapters/Chapter 2.md",
+    "backend/Chapters/Chapter 1.md",
+    "Images/Pasted image 20261223120914.png",
+    "backend/Chapters/Chapter 11.md",
+    "Images/Pasted image 20261223115805.png",
+    "Images/Pasted image 20261223115719.png",
+    "Images/Pasted image 20261223115502.png",
     "Systems/Pragmatic Programmer.md",
-    "backend/Images/Pasted image 20261216141536.png",
-    "backend/Images/Pasted image 20261216135250.png",
-    "backend/Images/Pasted image 20261218144422.png",
-    "backend/Images/Pasted image 20261217124814.png",
-    "backend/Images/Pasted image 20261217123841.png",
-    "backend/Images/Pasted image 20261217123839.png",
+    "Systems/Images/Pasted image 20261222141532.png",
+    "Systems/Images/Pasted image 20261222144106.png",
+    "Systems/Images/Pasted image 20261222142826.png",
+    "Systems/Images/Pasted image 20261222142700.png",
+    "Systems/Images/Pasted image 20261222142455.png",
+    "Systems/Images/Pasted image 20261222142446.png",
+    "backend/Chapters/Chapter 10.md",
+    "Memory",
+    "Security/Web Security.md",
+    "Images",
+    "Security",
+    "Books.canvas",
+    "backend/README.md",
+    "backend/Chapters/Chapter 9.md",
     "backend/Chapters/Chapter 8.md",
     "backend/Chapters/Chapter 6.md",
     "backend/Chapters/Untitled",
     "backend/Chapters/Chapter 7.md",
     "backend/Chapters/Chapter 7.5.md",
     "backend/Chapters/Chapter 5.md",
-    "backend/Chapters/Chapter 4.md",
-    "backend/Chapters/Chapter 3.md",
-    "backend/Chapters/Chapter 2.md",
-    "backend/Chapters/Chapter 1.md",
     "Systems/Images",
     "6.md",
     "Systems",
@@ -241,19 +289,9 @@
     "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/esm/api/index.d.mts",
     "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/esm/api/index.d.cts",
     "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/esm/api/index.cjs",
-    "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/cjs/api/index.mjs",
-    "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/cjs/api/index.d.mts",
-    "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/cjs/api/index.d.cts",
     "backend/DEMOS/JWT_auth/ts/node_modules/bcryptjs/src/bcrypt/prng/README.md",
     "backend/DEMOS/JWT_auth/ts/node_modules/send/node_modules/ms/readme.md",
     "backend/DEMOS/JWT_auth/ts/node_modules/send/node_modules/ms/license.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/jsonwebtoken/node_modules/ms/readme.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/jsonwebtoken/node_modules/ms/license.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/bcryptjs/dist/README.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/@types/serve-static/README.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/@types/send/README.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/@types/range-parser/README.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/@types/qs/README.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/@types/node/README.md"
+    "backend/DEMOS/JWT_auth/ts/node_modules/jsonwebtoken/node_modules/ms/readme.md"
   ]
 }
