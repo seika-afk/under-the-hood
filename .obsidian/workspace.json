@@ -25,12 +25,12 @@
             }
           },
           {
-            "id": "98e8b6b9219885db",
+            "id": "885311bb5169e588",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "backend/Chapter 12.md",
+                "file": "backend/Chapters/Chapter 13.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Chapter 12"
+              "title": "Chapter 13"
             }
           },
           {
@@ -75,8 +75,7 @@
               "title": "Resource"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -244,13 +243,15 @@
       "canvas:Create new canvas": false
     }
   },
-  "active": "53c71391afd91ac7",
+  "active": "c31598c99a5bc159",
   "lastOpenFiles": [
-    "Security/Web Security/Chapter 3.md",
-    "Security/Web Security/Chapter 1.md",
-    "backend/Chapter 12.md",
-    "Systems/Philosophy of software design.md",
     "Memory/Resource.md",
+    "Security/Web Security/Chapter 3.md",
+    "backend/Chapters/Chapter 13.md",
+    "Systems/Philosophy of software design.md",
+    "Pasted image 20261226192650.png",
+    "backend/Chapter 12.md",
+    "Security/Web Security/Chapter 1.md",
     "backend/Chapters/Chapter 4.md",
     "backend/Chapters/Chapter 3.md",
     "backend/Chapters/Chapter 2.md",
@@ -266,7 +267,6 @@
     "Systems/Images/Pasted image 20261222142826.png",
     "Systems/Images/Pasted image 20261222142700.png",
     "Systems/Images/Pasted image 20261222142455.png",
-    "Systems/Images/Pasted image 20261222142446.png",
     "backend/Chapters/Chapter 10.md",
     "Memory",
     "Security/Web Security.md",
@@ -290,8 +290,6 @@
     "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/esm/api/index.d.cts",
     "backend/DEMOS/JWT_auth/ts/node_modules/tsx/dist/esm/api/index.cjs",
     "backend/DEMOS/JWT_auth/ts/node_modules/bcryptjs/src/bcrypt/prng/README.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/send/node_modules/ms/readme.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/send/node_modules/ms/license.md",
-    "backend/DEMOS/JWT_auth/ts/node_modules/jsonwebtoken/node_modules/ms/readme.md"
+    "backend/DEMOS/JWT_auth/ts/node_modules/send/node_modules/ms/readme.md"
   ]
 }

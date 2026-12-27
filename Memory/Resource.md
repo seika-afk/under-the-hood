@@ -1,7 +1,7 @@
 > folder 
 
 
-https://medium.com/@danushidk507/memory-engineering-for-ai-agents-82c0d211ba51
+- [x] https://medium.com/@danushidk507/memory-engineering-for-ai-agents-82c0d211ba51
 
 
 https://youtu.be/aYfZN8t6AQs?si=7Yo4WXOzNhFmgMj2

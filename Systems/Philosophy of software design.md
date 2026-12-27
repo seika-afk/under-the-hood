@@ -83,12 +83,16 @@ The tactical tornado is a prolific programmer who pumps out code far faster than
 since
 Most of the code in any system is written by extending the existing code base
 
+Conversely, if you program tactically, you will finish your first projects 10–20% faster, but over time your development speed will slow as complexity accumulates
 
 
 
 
+# Modules should be deep
 
+### modular design
 
+modules must know something about each other
 
 
 
